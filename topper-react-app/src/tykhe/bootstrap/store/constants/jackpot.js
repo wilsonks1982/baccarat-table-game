@@ -1,0 +1,1 @@
+export const NO_JACKPOT_DIALOG = 'NO_JACKPOT_DIALOG';

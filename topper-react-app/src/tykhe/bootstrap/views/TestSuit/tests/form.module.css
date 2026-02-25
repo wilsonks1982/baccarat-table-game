@@ -1,0 +1,190 @@
+.h1, .h2, .h3, .h4, .h5, .h6 {
+    margin: 1.5rem 0 1rem 0;
+    font-family: inherit;
+    font-weight: 600;
+    line-height: 1.2;
+    color: inherit;
+}
+
+.h5 {
+    font-size: 1.25rem;
+}
+
+.layoutMain {
+    padding-left: 62px;
+}
+
+.layoutMain {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 100%;
+    padding-top: 82px;
+    transition: padding-left 0.2s;
+}
+
+.layoutContent {
+    padding: 30px 36px;
+    flex: 1 1 auto;
+}
+
+.pGrid {
+    display: flex;
+    flex-wrap: wrap;
+    margin-right: -1rem;
+    margin-left: -1rem;
+    margin-top: -1rem;
+}
+
+.pCol12 {
+    width: 100%;
+}
+
+.card {
+    background: #ffffff;
+    padding: 20px;
+    box-sizing: border-box;
+    box-shadow: 0px 10px 40px rgb(41 50 65 / 6%);
+    -moz-border-radius: 24px;
+    -webkit-border-radius: 24px;
+    border-radius: 24px;
+    margin-bottom: 2rem;
+}
+
+.pField.pGrid, .pFormgrid.pGrid {
+    margin-top: 0;
+}
+
+.pField {
+    margin-bottom: 1rem;
+}
+
+.pGrid {
+    display: flex;
+    flex-wrap: wrap;
+    margin-right: -0.5rem;
+    margin-left: -0.5rem;
+    margin-top: -0.5rem;
+}
+
+
+.pComponent {
+    font-family: Roboto;
+    font-size: 1rem;
+    font-weight: normal;
+}
+
+.pInputtext {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+    font-size: 1rem;
+    color: #69707A;
+    background: #ffffff;
+    padding: 0.5rem 0.5rem;
+    border: 1px solid #D4D6D9;
+    transition: background-color 0.2s, color 0.2s, border-color 0.2s, box-shadow 0.2s;
+    appearance: none;
+    border-radius: 6px;
+}
+
+.pInputFilled .pInputtext {
+    background-color: #FCFCFC;
+}
+
+.pButton {
+    margin: 0;
+    display: inline-flex;
+    cursor: pointer;
+    -webkit-user-select: none;
+    user-select: none;
+    align-items: center;
+    vertical-align: bottom;
+    text-align: center;
+    overflow: hidden;
+    position: relative;
+}
+
+.pButton {
+    color: #FFFFFF;
+    background: #464DF2;
+    border: 1px solid #464DF2;
+    padding: 0.5rem 1rem;
+    font-size: 1rem;
+    transition: background-color 0.2s, color 0.2s, border-color 0.2s, box-shadow 0.2s;
+    border-radius: 6px;
+}
+
+.pButton {
+    text-decoration: none;
+    color: #4f8eec;
+    color: var(--primary-color);
+}
+
+
+.pDropdown {
+    background: #ffffff;
+    border: 1px solid #D4D6D9;
+    transition: background-color 0.2s, color 0.2s, border-color 0.2s, box-shadow 0.2s;
+    border-radius: 6px;
+}
+
+
+.pDropdown {
+    display: inline-flex;
+    cursor: pointer;
+    position: relative;
+    -webkit-user-select: none;
+    user-select: none;
+}
+
+
+.pInputFilled .pDropdown {
+    background: #FCFCFC;
+}
+
+.pFluid .pDropdown {
+    display: flex;
+}
+
+.pDropdownLabel {
+    display: block;
+    white-space: nowrap;
+    overflow: hidden;
+    flex: 1 1 auto;
+    width: 1%;
+    text-overflow: ellipsis;
+    cursor: pointer;
+}
+
+.pDropdown .pDropdownLabel {
+    background: transparent;
+    border: 0 none;
+}
+
+.pInputFilled .pInputtext {
+    background-color: #FCFCFC;
+}
+
+.pFluid .pDropdown .pDropdownLabel {
+    width: 1%;
+}
+
+.pDropdownTrigger {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.pDropdown .pDropdownTrigger {
+    background: transparent;
+    color: #83888F;
+    width: 2.357rem;
+    border-top-right-radius: 6px;
+    border-bottom-right-radius: 6px;
+}
+
+.pInputwrapperFilled {
+    padding: 0.5rem 0.5rem;
+  }
+
+

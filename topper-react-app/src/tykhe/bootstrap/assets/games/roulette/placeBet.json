@@ -1,0 +1,61 @@
+{
+    "MessageType": "PlaceBet",
+    "TableId": "5001",
+    "destination": "player",
+    "ClientId": "20000181|91205|5001",
+    "roundId": 630589785,
+    "gameType": "AutomatedRoulette",
+    
+    "ClientIP": "103.161.57.14",
+    "CurrentPlayerToken": "ed990f5e-078a-460d-a380-e630f5b0a948",
+    "BetsList": [
+      {
+        "index": 100,
+        "betValue": 0.1,
+        "group": "1",
+        "betType": "bet"
+      },
+      {
+        "index": 130,
+        "betValue": 0.1,
+        "group": "1",
+        "betType": "bet"
+      },
+      {
+        "index": 700,
+        "betValue": 1,
+        "group": "1",
+        "betType": "bet"
+      },
+      {
+        "index": 801,
+        "betValue": 1,
+        "group": "1",
+        "betType": "bet"
+      },
+      {
+        "index": 802,
+        "betValue": 1,
+        "group": "1",
+        "betType": "bet"
+      },
+      {
+        "index": 903,
+        "betValue": 1,
+        "group": "1",
+        "betType": "bet"
+      },
+      {
+        "index": 904,
+        "betValue": 1,
+        "group": "1",
+        "betType": "bet"
+      },
+      {
+        "index": 905,
+        "betValue": 1,
+        "group": "1",
+        "betType": "bet"
+      }
+    ]
+  }

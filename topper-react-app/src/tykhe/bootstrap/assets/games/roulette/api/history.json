@@ -1,0 +1,265 @@
+{
+    "error_code": 0,
+    "error_message": "",
+    "result": [
+      {
+        "day": "2022-06-02",
+        "rounds": "6",
+        "bet": "4.20",
+        "win": "3.00",
+        "SessionCurrency": "USD"
+      },
+      {
+        "day": "2022-05-27",
+        "rounds": "28",
+        "bet": "18300.00",
+        "win": "16800.00",
+        "SessionCurrency": "USD"
+      },
+      {
+        "day": "2022-05-24",
+        "rounds": "15",
+        "bet": "2087.00",
+        "win": "4021.05",
+        "SessionCurrency": "USD"
+      },
+      {
+        "day": "2022-05-23",
+        "rounds": "1",
+        "bet": "0.71",
+        "win": "1.71",
+        "SessionCurrency": "USD"
+      },
+      {
+        "day": "2022-05-21",
+        "rounds": "2",
+        "bet": "2.00",
+        "win": "2.00",
+        "SessionCurrency": "USD"
+      },
+      {
+        "day": "2022-05-13",
+        "rounds": "8",
+        "bet": "9.40",
+        "win": "12.60",
+        "SessionCurrency": "USD"
+      },
+      {
+        "day": "2022-05-11",
+        "rounds": "1",
+        "bet": "0.40",
+        "win": "1.40",
+        "SessionCurrency": "USD"
+      },
+      {
+        "day": "2022-05-08",
+        "rounds": "1",
+        "bet": "1.00",
+        "win": "2.00",
+        "SessionCurrency": "USD"
+      },
+      {
+        "day": "2022-05-06",
+        "rounds": "1",
+        "bet": "6.20",
+        "win": "13.60",
+        "SessionCurrency": "USD"
+      },
+      {
+        "day": "2022-04-28",
+        "rounds": "2",
+        "bet": "1.00",
+        "win": "0.00",
+        "SessionCurrency": "USD"
+      },
+      {
+        "day": "2022-04-27",
+        "rounds": "13",
+        "bet": "83.10",
+        "win": "65.50",
+        "SessionCurrency": "USD"
+      },
+      {
+        "day": "2022-04-25",
+        "rounds": "6",
+        "bet": "41.50",
+        "win": "55.00",
+        "SessionCurrency": "USD"
+      },
+      {
+        "day": "2022-04-24",
+        "rounds": "2",
+        "bet": "60.00",
+        "win": "120.00",
+        "SessionCurrency": "USD"
+      },
+      {
+        "day": "2022-04-22",
+        "rounds": "3",
+        "bet": "53.50",
+        "win": "0.00",
+        "SessionCurrency": "USD"
+      },
+      {
+        "day": "2022-04-18",
+        "rounds": "5",
+        "bet": "223.00",
+        "win": "411.00",
+        "SessionCurrency": "USD"
+      },
+      {
+        "day": "2022-04-08",
+        "rounds": "5",
+        "bet": "39.00",
+        "win": "4.50",
+        "SessionCurrency": "USD"
+      },
+      {
+        "day": "2022-03-29",
+        "rounds": "1",
+        "bet": "2.00",
+        "win": "0.00",
+        "SessionCurrency": "USD"
+      },
+      {
+        "day": "2022-03-28",
+        "rounds": "2",
+        "bet": "3.00",
+        "win": "4.00",
+        "SessionCurrency": "USD"
+      },
+      {
+        "day": "2022-03-24",
+        "rounds": "10",
+        "bet": "1887.50",
+        "win": "2913.50",
+        "SessionCurrency": "USD"
+      },
+      {
+        "day": "2022-03-16",
+        "rounds": "3",
+        "bet": "17.00",
+        "win": "18.00",
+        "SessionCurrency": "USD"
+      },
+      {
+        "day": "2022-03-15",
+        "rounds": "8",
+        "bet": "20.60",
+        "win": "4.80",
+        "SessionCurrency": "USD"
+      },
+      {
+        "day": "2022-03-12",
+        "rounds": "2",
+        "bet": "1250.00",
+        "win": "2686.52",
+        "SessionCurrency": "USD"
+      },
+      {
+        "day": "2022-03-10",
+        "rounds": "6",
+        "bet": "16.20",
+        "win": "20.00",
+        "SessionCurrency": "USD"
+      },
+      {
+        "day": "2022-03-09",
+        "rounds": "2",
+        "bet": "6.00",
+        "win": "0.00",
+        "SessionCurrency": "USD"
+      },
+      {
+        "day": "2022-03-06",
+        "rounds": "1",
+        "bet": "11.86",
+        "win": "12.81",
+        "SessionCurrency": "USD"
+      },
+      {
+        "day": "2022-03-01",
+        "rounds": "1",
+        "bet": "1.00",
+        "win": "2.00",
+        "SessionCurrency": "USD"
+      },
+      {
+        "day": "2022-02-22",
+        "rounds": "4",
+        "bet": "35.00",
+        "win": "57.00",
+        "SessionCurrency": "USD"
+      },
+      {
+        "day": "2022-01-28",
+        "rounds": "3",
+        "bet": "61.00",
+        "win": "1.95",
+        "SessionCurrency": "USD"
+      },
+      {
+        "day": "2022-01-27",
+        "rounds": "1",
+        "bet": "25.00",
+        "win": "50.00",
+        "SessionCurrency": "USD"
+      },
+      {
+        "day": "2022-01-25",
+        "rounds": "2",
+        "bet": "2.50",
+        "win": "0.00",
+        "SessionCurrency": "USD"
+      },
+      {
+        "day": "2022-01-18",
+        "rounds": "1",
+        "bet": "1.00",
+        "win": "2.00",
+        "SessionCurrency": "USD"
+      },
+      {
+        "day": "2022-01-10",
+        "rounds": "4",
+        "bet": "3.00",
+        "win": "1.00",
+        "SessionCurrency": "USD"
+      },
+      {
+        "day": "2022-01-05",
+        "rounds": "4",
+        "bet": "6.00",
+        "win": "6.00",
+        "SessionCurrency": "USD"
+      },
+      {
+        "day": "2022-01-04",
+        "rounds": "5",
+        "bet": "5.90",
+        "win": "6.00",
+        "SessionCurrency": "USD"
+      },
+      {
+        "day": "2021-12-13",
+        "rounds": "1",
+        "bet": "1.00",
+        "win": "0.00",
+        "SessionCurrency": "USD"
+      },
+      {
+        "day": "2021-12-12",
+        "rounds": "4",
+        "bet": "9.00",
+        "win": "41.10",
+        "SessionCurrency": "USD"
+      },
+      {
+        "day": "2021-12-06",
+        "rounds": "3",
+        "bet": "22.00",
+        "win": "24.00",
+        "SessionCurrency": "USD"
+      }
+    ]
+  }

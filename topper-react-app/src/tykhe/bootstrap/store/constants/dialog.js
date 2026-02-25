@@ -1,0 +1,16 @@
+export const LOW_BALANCE_DIALOG = 'LowBalanceDialog';
+export const DISCONNECTION_DIALOG = 'DisconnectionDialog';
+export const DISCONNECTED_SESSION_DIALOG = 'DisconnectedSessionDialog';
+export const DISCONNECTED_FOR_INACTIVITY_DIALOG = 'DisconnectedForInactivityDialog';
+export const TABLE_CLOSED_DIALOG = 'TableClosedDialog';
+export const NO_VIDEO_DIALOG = 'NoVideoDialog';
+export const VIDEO_ERROR_DIALOG = 'VideoErrorDialog';
+export const DAILY_LIMIT_EXCEEDED_DIALOG = 'DailyLimitExceededDialog';
+export const LOW_REAL_BALANCE_DIALOG = 'LowRealBalanceDialog';
+export const JACKPOT_INFO_DIALOG = 'JackpotInfoDialog';
+export const JACKPOT_WELCOME_DIALOG = 'JackpotWelcomeDialog';
+export const RECONNECTING_SOCKET_DIALOG = 'ReconnectingSocketDialog';
+export const REALITY_CHECK_DIALOG = 'RealityCheckDialog';
+export const UKGC_DIALOG = 'UKGC_DIALOG';
+export const OPERATOR_ERROR_DIALOG = 'OperatorErrorDialog';
+export const GENERIC_DIALOG = 'GenericDialog';

@@ -1,0 +1,17 @@
+var EIGHT = '#46A647';
+var NINE = '#178DC8';
+var TEN = '#CC1E26';
+var ELEVEN = '#EC8251';
+var RIBBON_COLORS = {
+  EIGHT: EIGHT,
+  NINE: NINE,
+  TEN: TEN,
+  ELEVEN: ELEVEN
+};
+export default {
+  EIGHT: EIGHT,
+  NINE: NINE,
+  TEN: TEN,
+  ELEVEN: ELEVEN,
+  RIBBON_COLORS: RIBBON_COLORS
+};

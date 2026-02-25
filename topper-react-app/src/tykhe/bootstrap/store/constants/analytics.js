@@ -1,0 +1,49 @@
+export const INITIAL_DATA = 'initial_player';
+export const PRELOADER_TIME = 'preloader_time';
+export const ORIENTATION_CHANGE = 'change_orientation';
+export const PAGE_CHANGE = 'change_page';
+export const PLAY = 'play';
+export const LIMIT_MENU_SHOW = 'limit_choice_show';
+export const LIMIT_MENU_CLOSE = 'limit_choice_close';
+export const CASHIER = 'cashier';
+export const HOME = 'home';
+export const CHANGE_LANGUAGE = 'change_language';
+export const FAVORITE = 'favorite';
+export const ERROR_SHOW = 'error_show';
+export const ERROR_CLICK = 'error_click';
+export const VIDEO_ERROR = 'video_error';
+export const FULLSCREEN = 'fullscreen';
+export const NO_BALANCE = 'no_balance';
+export const DISCONNECT_SHOW = 'disconnect_show';
+export const DISCONNECT_CLICK = 'disconnect_click';
+export const REALITY_CHECK_ACTION = 'reality_check_action';
+export const OPERATOR_ERROR_ACTION = 'operator_error_action';
+export const AUTO_ADJUST = 'auto_adjust';
+export const GAME_LOADING = 'game_loading';
+export const GAME_LOADED = 'game_loaded';
+export const HOME_CLICK = 'home_click';
+export const PLAYER_DETAILED_HISTORY_CLICK = 'player_detailed_history_click';
+export const CASHIER_CLICK = 'cashier_click';
+export const HIDE_OTHERS_CHAT = 'hide_others_chat';
+export const GAME_SOUNDS = 'game_sounds';
+export const GAME_VOLUME = 'game_volume';
+export const OPEN_MINI_LOBBY = 'open_mini_lobby';
+export const OPEN_MINI_LOBBY_TABLE = 'open_mini_lobby_table';
+export const TOGGLE_TIPS = 'toggle_tips';
+export const SEND_TIP = 'send_tip';
+export const BET_ACTION_REBET = 'bet_action_rebet';
+export const BET_ACTION_DOUBLE = 'bet_action_double';
+export const BET_ACTION_UNDO = 'bet_action_undo';
+export const BET_ACTION_CLEAR = 'bet_action_clear';
+export const BET_ACTION_REQUEST = 'bet_action_request';
+export const SELECT_CHIP = 'select_chip';
+export const CHANGE_DEFAULT_CHIP = 'change_default_chip';
+export const LAST_BET_ACTION = 'last_bet_action';
+export const VIDEO_QUALITY_SET = 'video_quality_set';
+export const OPEN_TABLE = 'OpenTable_DirectLink';
+export const HIDE_UI = 'hide_ui';
+export const CASHIER_SOURCE = {
+  LOW_BALANCE: 'low_balance',
+  MENU: 'menu',
+  GAME_FOOTER: 'game_footer'
+};

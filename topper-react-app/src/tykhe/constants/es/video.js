@@ -1,0 +1,40 @@
+var HI_RESOLUTION = 'hi';
+var LOW_RESOLUTION = 'low';
+var ON_ERROR = 'onError';
+var ON_LOADING = 'onLoading';
+var ON_META_DATA = 'onMetaData';
+var ON_MUTED = 'onMuted';
+var ON_MUTE = 'onMute';
+var ON_PAUSE = 'onPause';
+var ON_PLAY = 'onPlay';
+var ON_READY = 'onReady';
+var ON_START_BUFFERING = 'onStartBuffering';
+var ON_STATS = 'onStats';
+var ON_STOP_BUFFERING = 'onStopBuffering';
+var ON_STREAM_INFO = 'onStreamInfo';
+var ON_STREAM_INFO_UPDATE = 'onStreamInfoUpdate';
+var ON_UNMUTED = 'onUnmuted';
+var ON_UNMUTE = 'onUnmute';
+var ON_VOLUME_CHANGE = 'onVolumeChange';
+var ON_WARNING = 'onWarning';
+export var VIDEO = {
+  HI_RESOLUTION: HI_RESOLUTION,
+  LOW_RESOLUTION: LOW_RESOLUTION,
+  ON_ERROR: ON_ERROR,
+  ON_LOADING: ON_LOADING,
+  ON_META_DATA: ON_META_DATA,
+  ON_MUTED: ON_MUTED,
+  ON_MUTE: ON_MUTE,
+  ON_PAUSE: ON_PAUSE,
+  ON_PLAY: ON_PLAY,
+  ON_READY: ON_READY,
+  ON_START_BUFFERING: ON_START_BUFFERING,
+  ON_STATS: ON_STATS,
+  ON_STOP_BUFFERING: ON_STOP_BUFFERING,
+  ON_STREAM_INFO: ON_STREAM_INFO,
+  ON_STREAM_INFO_UPDATE: ON_STREAM_INFO_UPDATE,
+  ON_UNMUTED: ON_UNMUTED,
+  ON_UNMUTE: ON_UNMUTE,
+  ON_VOLUME_CHANGE: ON_VOLUME_CHANGE,
+  ON_WARNING: ON_WARNING
+};

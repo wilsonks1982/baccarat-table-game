@@ -1,0 +1,12 @@
+{
+  "MessageType": "NO_MORE_BETS",
+  "TableId": "5001",
+  "destination": "player",
+  "ClientId": "20000181|91205|5001",
+  "roundId": 630584527,
+  "gameType": "AutomatedRoulette",
+  "RoundTripStartTime": 1651823339139,
+  "timeStamp": "2022-05-06 07:48:59:139",
+
+  "MessageID": "0002"
+}

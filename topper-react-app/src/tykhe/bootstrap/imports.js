@@ -1,0 +1,1 @@
+export const resultMessageImport = () => import('./views/GameResults/ResultMessage');

@@ -1,0 +1,16 @@
+export const MOBILE_CARD_SIZE = {
+  WIDTH: 36,
+  HEIGHT: 52
+};
+export const DESKTOP_CARD_SIZE = {
+  WIDTH: 52,
+  HEIGHT: 76
+};
+export const MOBILE_CARDS_TRANSLATEX = {
+  DEFAULT: 16,
+  STACKED: 22
+};
+export const DESKTOP_CARDS_TRANSLATEX = {
+  DEFAULT: 26,
+  STACKED: 30
+};

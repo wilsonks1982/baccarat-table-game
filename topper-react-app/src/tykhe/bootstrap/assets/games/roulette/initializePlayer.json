@@ -1,0 +1,15 @@
+{
+  "MessageType": "INITIALIZE_PLAYER",
+  "TableId": "5001",
+  "LimitId": 200645,
+  "destination": "gameEngine",
+  "ClientId": "20000181|91205|5001",
+  "SessionCurrency": "USD",
+  "CurrentPlayerToken": "ed990f5e-078a-460d-a380-e630f5b0a948",
+  "gameType": "7",
+  "Language": "ENGLISH",
+  "ClientIp": "103.161.57.14",
+  "Nickname": "Pualy",
+  "OperatorID": 20000181,
+  "clientType": "html"
+}

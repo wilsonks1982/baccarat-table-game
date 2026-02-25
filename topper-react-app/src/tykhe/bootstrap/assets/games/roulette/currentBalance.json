@@ -1,0 +1,14 @@
+{
+  "MessageType": "CURRENT_BALANCE",
+  "TableId": "5001",
+  "destination": "player",
+  "ClientId": "20000181|91205|5001",
+  "roundId": 630584527,
+  "gameType": "7",
+  "RoundTripStartTime": 1651823330477,
+  "timeStamp": "2022-05-06 07:48:50:477",
+
+  "balance": 3621.37,
+  "SessionCurrency": "USD",
+  "MessageID": "2021"
+}

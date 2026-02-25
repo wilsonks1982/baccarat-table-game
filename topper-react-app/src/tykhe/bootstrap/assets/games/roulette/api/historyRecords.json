@@ -1,0 +1,62 @@
+{
+    "error_code": 0,
+    "error_message": "",
+    "result": {
+      "player_history": [
+        {
+          "bet": 0.2,
+          "win": 0,
+          "game_id": "3",
+          "table_id": "221000",
+          "date": "2022-06-02 16:41:30",
+          "round_id": "704867419",
+          "currency": "USD"
+        },
+        {
+          "bet": 1,
+          "win": 0,
+          "game_id": "3",
+          "table_id": "221000",
+          "date": "2022-06-02 16:33:45",
+          "round_id": "704852951",
+          "currency": "USD"
+        },
+        {
+          "bet": 0.5,
+          "win": 0,
+          "game_id": "15",
+          "table_id": "507000",
+          "date": "2022-06-02 14:32:56",
+          "round_id": "704628452",
+          "currency": "USD"
+        },
+        {
+          "bet": 0.5,
+          "win": 0,
+          "game_id": "15",
+          "table_id": "507000",
+          "date": "2022-06-02 14:31:12",
+          "round_id": "704625545",
+          "currency": "USD"
+        },
+        {
+          "bet": 1.5,
+          "win": 3,
+          "game_id": "15",
+          "table_id": "507000",
+          "date": "2022-06-02 14:29:42",
+          "round_id": "704622744",
+          "currency": "USD"
+        },
+        {
+          "bet": 0.5,
+          "win": 0,
+          "game_id": "15",
+          "table_id": "507000",
+          "date": "2022-06-02 14:28:10",
+          "round_id": "704619695",
+          "currency": "USD"
+        }
+      ]
+    }
+  }

@@ -1,0 +1,28 @@
+{
+    "MessageType": "WonBets",
+    "destination": "player",
+    "ClientId": "20000181|91205|5001",
+    "RoundTripStartTime": 1651823532592,
+    "WinningBets": [
+      {
+        "WinningIndex": "905",
+        "WinAmount": 2
+      },
+      {
+        "WinningIndex": "130",
+        "WinAmount": 3.6
+      },
+      {
+        "WinningIndex": "802",
+        "WinAmount": 3
+      },
+      {
+        "WinningIndex": "700",
+        "WinAmount": 3
+      },
+      {
+        "WinningIndex": "903",
+        "WinAmount": 2
+      }
+    ]
+  }

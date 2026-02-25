@@ -1,0 +1,657 @@
+{
+  "MessageType": "InitialData",
+  "TableId": "5001",
+  "destination": "player",
+  "ClientId": "20000181|91205|5001",
+  "roundId": 630584527,
+  "gameType": "AutomatedRoulette",
+  "RoundTripStartTime": 1651823330477,
+  "timeStamp": "2022-05-06 07:48:50:476",
+
+  "data": {
+    "Group": {
+      "GroupFirstLine": 33.4,
+      "GroupSecondLine": 31.6,
+      "GroupThirdLine": 31.6,
+      "Group1to12": 29.8,
+      "Group13to24": 33.2,
+      "Group25to36": 33.6,
+      "GroupBlack": 46.4,
+      "GroupRed": 50.2,
+      "GroupOdd": 51.2,
+      "GroupEven": 45.4,
+      "Group1to18": 45.6,
+      "Group19to36": 51
+    },
+    "playerBetOfThisRound": [],
+    "ColdNumbers": [
+      32,
+      24,
+      31,
+      2,
+      11
+    ],
+    "balance": 3621.37,
+    "LastWinners": [
+      {
+        "WinAmount": 900,
+        "Nickname": "Murthy_M"
+      },
+      {
+        "WinAmount": 18,
+        "Nickname": "Razor3434"
+      },
+      {
+        "WinAmount": 180,
+        "Nickname": "Player149127"
+      },
+      {
+        "WinAmount": 400,
+        "Nickname": "9082Venkat"
+      },
+      {
+        "WinAmount": 27,
+        "Nickname": "inandemir"
+      },
+      {
+        "WinAmount": 200,
+        "Nickname": "Player175403"
+      },
+      {
+        "WinAmount": 240,
+        "Nickname": "1306556"
+      },
+      {
+        "WinAmount": 100,
+        "Nickname": "31298192"
+      },
+      {
+        "WinAmount": 108,
+        "Nickname": "despoo"
+      },
+      {
+        "WinAmount": 360,
+        "Nickname": "manjudurga008r"
+      },
+      {
+        "WinAmount": 18,
+        "Nickname": "ali0700"
+      },
+      {
+        "WinAmount": 90,
+        "Nickname": "Player174549"
+      },
+      {
+        "WinAmount": 360,
+        "Nickname": "549AVIAANA"
+      }
+    ],
+    "HotNumbers": [
+      29,
+      22,
+      25,
+      21,
+      26
+    ],
+    "History": [
+      {
+        "WinningNumber": 23,
+        "roundId": 630337219
+      },
+      {
+        "WinningNumber": 28,
+        "roundId": 630339736
+      },
+      {
+        "WinningNumber": 35,
+        "roundId": 630341851
+      },
+      {
+        "WinningNumber": 21,
+        "roundId": 630344335
+      },
+      {
+        "WinningNumber": 31,
+        "roundId": 630346879
+      },
+      {
+        "WinningNumber": 5,
+        "roundId": 630349007
+      },
+      {
+        "WinningNumber": 29,
+        "roundId": 630351723
+      },
+      {
+        "WinningNumber": 36,
+        "roundId": 630354223
+      },
+      {
+        "WinningNumber": 27,
+        "roundId": 630356664
+      },
+      {
+        "WinningNumber": 32,
+        "roundId": 630358834
+      },
+      {
+        "WinningNumber": 35,
+        "roundId": 630361413
+      },
+      {
+        "WinningNumber": 3,
+        "roundId": 630363667
+      },
+      {
+        "WinningNumber": 5,
+        "roundId": 630366263
+      },
+      {
+        "WinningNumber": 6,
+        "roundId": 630368355
+      },
+      {
+        "WinningNumber": 25,
+        "roundId": 630370947
+      },
+      {
+        "WinningNumber": 30,
+        "roundId": 630373220
+      },
+      {
+        "WinningNumber": 1,
+        "roundId": 630375836
+      },
+      {
+        "WinningNumber": 23,
+        "roundId": 630378246
+      },
+      {
+        "WinningNumber": 7,
+        "roundId": 630380622
+      },
+      {
+        "WinningNumber": 8,
+        "roundId": 630382833
+      },
+      {
+        "WinningNumber": 36,
+        "roundId": 630385485
+      },
+      {
+        "WinningNumber": 0,
+        "roundId": 630387787
+      },
+      {
+        "WinningNumber": 27,
+        "roundId": 630390034
+      },
+      {
+        "WinningNumber": 10,
+        "roundId": 630392386
+      },
+      {
+        "WinningNumber": 36,
+        "roundId": 630394786
+      },
+      {
+        "WinningNumber": 18,
+        "roundId": 630397102
+      },
+      {
+        "WinningNumber": 20,
+        "roundId": 630399348
+      },
+      {
+        "WinningNumber": 5,
+        "roundId": 630401899
+      },
+      {
+        "WinningNumber": 29,
+        "roundId": 630404289
+      },
+      {
+        "WinningNumber": 10,
+        "roundId": 630406536
+      },
+      {
+        "WinningNumber": 11,
+        "roundId": 630409293
+      },
+      {
+        "WinningNumber": 5,
+        "roundId": 630411838
+      },
+      {
+        "WinningNumber": 28,
+        "roundId": 630414498
+      },
+      {
+        "WinningNumber": 10,
+        "roundId": 630416971
+      },
+      {
+        "WinningNumber": 7,
+        "roundId": 630419561
+      },
+      {
+        "WinningNumber": 8,
+        "roundId": 630422012
+      },
+      {
+        "WinningNumber": 5,
+        "roundId": 630424319
+      },
+      {
+        "WinningNumber": 8,
+        "roundId": 630426838
+      },
+      {
+        "WinningNumber": 29,
+        "roundId": 630429220
+      },
+      {
+        "WinningNumber": 34,
+        "roundId": 630431964
+      },
+      {
+        "WinningNumber": 6,
+        "roundId": 630434281
+      },
+      {
+        "WinningNumber": 3,
+        "roundId": 630436543
+      },
+      {
+        "WinningNumber": 23,
+        "roundId": 630439016
+      },
+      {
+        "WinningNumber": 2,
+        "roundId": 630441517
+      },
+      {
+        "WinningNumber": 0,
+        "roundId": 630444208
+      },
+      {
+        "WinningNumber": 7,
+        "roundId": 630446638
+      },
+      {
+        "WinningNumber": 36,
+        "roundId": 630449089
+      },
+      {
+        "WinningNumber": 28,
+        "roundId": 630451807
+      },
+      {
+        "WinningNumber": 8,
+        "roundId": 630454502
+      },
+      {
+        "WinningNumber": 27,
+        "roundId": 630457051
+      },
+      {
+        "WinningNumber": 30,
+        "roundId": 630459461
+      },
+      {
+        "WinningNumber": 17,
+        "roundId": 630461847
+      },
+      {
+        "WinningNumber": 19,
+        "roundId": 630464433
+      },
+      {
+        "WinningNumber": 21,
+        "roundId": 630466899
+      },
+      {
+        "WinningNumber": 16,
+        "roundId": 630469185
+      },
+      {
+        "WinningNumber": 14,
+        "roundId": 630471591
+      },
+      {
+        "WinningNumber": 6,
+        "roundId": 630474044
+      },
+      {
+        "WinningNumber": 0,
+        "roundId": 630476092
+      },
+      {
+        "WinningNumber": 25,
+        "roundId": 630478780
+      },
+      {
+        "WinningNumber": 27,
+        "roundId": 630481154
+      },
+      {
+        "WinningNumber": 34,
+        "roundId": 630483948
+      },
+      {
+        "WinningNumber": 26,
+        "roundId": 630486267
+      },
+      {
+        "WinningNumber": 31,
+        "roundId": 630488911
+      },
+      {
+        "WinningNumber": 6,
+        "roundId": 630491716
+      },
+      {
+        "WinningNumber": 2,
+        "roundId": 630494333
+      },
+      {
+        "WinningNumber": 15,
+        "roundId": 630496723
+      },
+      {
+        "WinningNumber": 29,
+        "roundId": 630499382
+      },
+      {
+        "WinningNumber": 21,
+        "roundId": 630501676
+      },
+      {
+        "WinningNumber": 15,
+        "roundId": 630504346
+      },
+      {
+        "WinningNumber": 19,
+        "roundId": 630506975
+      },
+      {
+        "WinningNumber": 14,
+        "roundId": 630509434
+      },
+      {
+        "WinningNumber": 0,
+        "roundId": 630511906
+      },
+      {
+        "WinningNumber": 4,
+        "roundId": 630514632
+      },
+      {
+        "WinningNumber": 28,
+        "roundId": 630517409
+      },
+      {
+        "WinningNumber": 25,
+        "roundId": 630519790
+      },
+      {
+        "WinningNumber": 34,
+        "roundId": 630522200
+      },
+      {
+        "WinningNumber": 11,
+        "roundId": 630524842
+      },
+      {
+        "WinningNumber": 25,
+        "roundId": 630527396
+      },
+      {
+        "WinningNumber": 15,
+        "roundId": 630530002
+      },
+      {
+        "WinningNumber": 3,
+        "roundId": 630532458
+      },
+      {
+        "WinningNumber": 6,
+        "roundId": 630535046
+      },
+      {
+        "WinningNumber": 5,
+        "roundId": 630537596
+      },
+      {
+        "WinningNumber": 3,
+        "roundId": 630539939
+      },
+      {
+        "WinningNumber": 9,
+        "roundId": 630542740
+      },
+      {
+        "WinningNumber": 25,
+        "roundId": 630545142
+      },
+      {
+        "WinningNumber": 20,
+        "roundId": 630547777
+      },
+      {
+        "WinningNumber": 28,
+        "roundId": 630550084
+      },
+      {
+        "WinningNumber": 13,
+        "roundId": 630552714
+      },
+      {
+        "WinningNumber": 21,
+        "roundId": 630555043
+      },
+      {
+        "WinningNumber": 9,
+        "roundId": 630557413
+      },
+      {
+        "WinningNumber": 18,
+        "roundId": 630559917
+      },
+      {
+        "WinningNumber": 15,
+        "roundId": 630562654
+      },
+      {
+        "WinningNumber": 20,
+        "roundId": 630565073
+      },
+      {
+        "WinningNumber": 29,
+        "roundId": 630567164
+      },
+      {
+        "WinningNumber": 16,
+        "roundId": 630569687
+      },
+      {
+        "WinningNumber": 22,
+        "roundId": 630572430
+      },
+      {
+        "WinningNumber": 23,
+        "roundId": 630574786
+      },
+      {
+        "WinningNumber": 31,
+        "roundId": 630577118
+      },
+      {
+        "WinningNumber": 0,
+        "roundId": 630579739
+      },
+      {
+        "WinningNumber": 16,
+        "roundId": 630582308
+      }
+    ],
+    "Statistics": [
+      {
+        "Number": 0,
+        "Percent": 3.4
+      },
+      {
+        "Number": 1,
+        "Percent": 2.6
+      },
+      {
+        "Number": 2,
+        "Percent": 1.8
+      },
+      {
+        "Number": 3,
+        "Percent": 3
+      },
+      {
+        "Number": 4,
+        "Percent": 2
+      },
+      {
+        "Number": 5,
+        "Percent": 3
+      },
+      {
+        "Number": 6,
+        "Percent": 2.8
+      },
+      {
+        "Number": 7,
+        "Percent": 3
+      },
+      {
+        "Number": 8,
+        "Percent": 2.6
+      },
+      {
+        "Number": 9,
+        "Percent": 2.4
+      },
+      {
+        "Number": 10,
+        "Percent": 2.6
+      },
+      {
+        "Number": 11,
+        "Percent": 1.8
+      },
+      {
+        "Number": 12,
+        "Percent": 2.2
+      },
+      {
+        "Number": 13,
+        "Percent": 3.4
+      },
+      {
+        "Number": 14,
+        "Percent": 3
+      },
+      {
+        "Number": 15,
+        "Percent": 2.6
+      },
+      {
+        "Number": 16,
+        "Percent": 2
+      },
+      {
+        "Number": 17,
+        "Percent": 2.4
+      },
+      {
+        "Number": 18,
+        "Percent": 2.4
+      },
+      {
+        "Number": 19,
+        "Percent": 2.4
+      },
+      {
+        "Number": 20,
+        "Percent": 2
+      },
+      {
+        "Number": 21,
+        "Percent": 4
+      },
+      {
+        "Number": 22,
+        "Percent": 4.2
+      },
+      {
+        "Number": 23,
+        "Percent": 3.4
+      },
+      {
+        "Number": 24,
+        "Percent": 1.4
+      },
+      {
+        "Number": 25,
+        "Percent": 4
+      },
+      {
+        "Number": 26,
+        "Percent": 3.6
+      },
+      {
+        "Number": 27,
+        "Percent": 2.4
+      },
+      {
+        "Number": 28,
+        "Percent": 2.4
+      },
+      {
+        "Number": 29,
+        "Percent": 4.4
+      },
+      {
+        "Number": 30,
+        "Percent": 3
+      },
+      {
+        "Number": 31,
+        "Percent": 1.6
+      },
+      {
+        "Number": 32,
+        "Percent": 1.2
+      },
+      {
+        "Number": 33,
+        "Percent": 2.4
+      },
+      {
+        "Number": 34,
+        "Percent": 3.2
+      },
+      {
+        "Number": 35,
+        "Percent": 2.4
+      },
+      {
+        "Number": 36,
+        "Percent": 3
+      }
+    ]
+  },
+  "VideoStreamData": {
+    "videoStreamHtmlIP": "",
+    "videoStreamFlashURL": "",
+    "videoStreamHtmlURL": "",
+    "videoStreamFlashIP": ""
+  },
+  "RouletteType": "automatedRoulette",
+  "physicalTableId": "5001"
+}

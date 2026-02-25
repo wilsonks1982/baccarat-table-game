@@ -1,0 +1,1 @@
+export var NAMESPACE = '_@@tykhe@@_';

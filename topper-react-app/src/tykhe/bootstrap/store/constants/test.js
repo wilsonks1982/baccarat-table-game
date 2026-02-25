@@ -1,0 +1,11 @@
+export const UPDATE_BALANCE = 'UpdateBalance';
+export const GAME_ENGINE_INTERFACE = 'GameEngineInterface';
+export const INITIALIZE_PLAYER = 'InitializePlayer';
+export const INITIAL_DATA= 'InitialData';
+export const CURRENT_BALANCE = 'CurrentBalance';
+export const PLACE_YOUR_BETS = 'PlaceYourBets';
+export const CARD= 'Card';
+export const CANCEL_LAST_CARD= 'CancelLastCard';
+export const GAME_RESULT= 'GameResult';
+export const SHUFFLE= 'Shuffle';
+export const NO_MORE_BETS = 'NoMoreBets';
